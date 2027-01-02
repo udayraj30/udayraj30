@@ -1,6 +1,6 @@
 # Uday Raj Dhavande
 
-DevOps / SRE engineer in Hyderabad. I run bare-metal Kubernetes for production banking workloads: the clusters, the delivery pipelines, and the monitoring that tells us when something is wrong.
+DevOps engineer in Hyderabad. I run bare-metal Kubernetes for production banking workloads: the clusters, the delivery pipelines, and the monitoring that tells us when something is wrong.
 
 About two and a half years in production. RHCSA certified.
 
@@ -26,4 +26,4 @@ Currently studying for AWS Solutions Architect Associate and HashiCorp Terraform
 
 ## Writing
 
-I write about Linux internals, Kubernetes, observability and DevOps workflows on Medium and LinkedIn.
+I write about Linux internals, Kubernetes, observability and DevOps workflows on [Medium](https://medium.com/@udayrajdhavande8) and [LinkedIn](https://www.linkedin.com/in/uday-85a803204/).
